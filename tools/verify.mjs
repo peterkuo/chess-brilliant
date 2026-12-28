@@ -224,7 +224,7 @@ test('browser launches advance independently from installed windows, including o
 });
 
 test('one public GoatCounter visit, isolated from private URLs and offline use', () => {
-  const entry = 'https://peterkuo.github.io/chess-master/';
+  const entry = 'https://peterkuo.github.io/chess-brilliant/';
   const code = read('site.js').split('// Count public page visits only.')[1].split('// End page count.')[0];
   function simulate(url, online = true, frame = false) {
     const hits = [], handlers = new Set();
@@ -249,13 +249,13 @@ test('one public GoatCounter visit, isolated from private URLs and offline use',
     const [[u,options]] = hits;
     assert.equal(u.origin+u.pathname,'https://taione.goatcounter.com/count');
     assert.deepEqual([...u.searchParams.keys()],['p','t','rnd']);
-    assert.equal(u.searchParams.get('p'),'/chess-master/');
-    assert.equal(u.searchParams.get('t'),'chess-master');
+    assert.equal(u.searchParams.get('p'),'/chess-brilliant/');
+    assert.equal(u.searchParams.get('t'),'chess-brilliant');
     assert.equal(options.credentials,'omit');
     assert.equal(options.referrerPolicy,'origin');
   }
-  for (const addr of ['file:///chess-master/index.html','http://localhost/chess-master/',
-    'https://example.org/chess-master/',entry+'other.html',entry+'offline.html',entry+'nested/']) {
+  for (const addr of ['https://peterkuo.github.io/chess-master/','https://peterkuo.github.io/chess-master/index.html','file:///chess-brilliant/index.html','http://localhost/chess-brilliant/',
+    'https://example.org/chess-brilliant/',entry+'other.html',entry+'offline.html',entry+'nested/']) {
     assert.equal(simulate(addr).length,0);
   }
   assert.equal(simulate(entry,false).length,0);
@@ -266,6 +266,7 @@ test('history stays on demand, separate from offline files and automatic upgrade
   const page = read('index.html'), worker = read('sw.js');
   assert.match(page, /<dialog\b[^>]*aria-labelledby="guide"[\s\S]*?id="versions"[\s\S]*?<\/dialog>/);
   assert.match(page,/src="\.\/versions\.js"/);
+  assert.ok(read('versions.js').includes("download.download = 'chess-brilliant-'+version+'.html'"));
   assert.ok(worker.includes("'./versions.js'"));
   assert.doesNotMatch(worker,/\.\/history\//);
   assert.doesNotMatch(read('offline.html'),/id="versions"|\.\/history\/|src="\.\/versions\.js"/);
@@ -301,7 +302,7 @@ test('archive index is complete, newest first, with isolated, fixed, licensed co
       .replace(/fetch\('\.\/vendor\/stockfish\/[^']+'\)/g, '');
     assert.doesNotMatch(checkedHtml,/serviceWorker|goatcounter|indexedDB|sessionStorage|\bfetch\s*\(/i);
     for (const call of html.matchAll(/localStorage\.\w+\((.*)/g)) {
-      assert.ok(call[1].startsWith("'archive:chess-master:"+version+":' + "),file);
+      assert.ok(call[1].startsWith("'archive:chess-brilliant:"+version+":' + "),file);
     }
   }
   assert.deepEqual(readdirSync('history').sort(),files.sort());

@@ -28,3 +28,5 @@
 ## 📥 近期收件區
 
 - `2026-12-28`：v001 完成建置、全硬防線（verify 22/22、lint 0/0、smoke 8/8）與獨立評審團 2.1 複驗 **94 / 100** 放行，已本機 commit 並釋鎖，待 GH 發布員單線建倉上架。
+
+- 正式站統計限定 /chess-brilliant/ 與其 index.html。歷史下載檔名使用 chess-brilliant-vNNN.html，測試須排除母版網址。
