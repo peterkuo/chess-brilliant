@@ -1,6 +1,15 @@
 import { readFileSync, writeFileSync } from 'node:fs';
-import { gzipSync } from 'node:zlib';
+import { gzipSync, gunzipSync } from 'node:zlib';
 import { pathToFileURL } from 'node:url';
+
+// Preserve the shipped gzip header across Node platforms. OS is informational
+// (byte 9); the existing offline bundles use 10. Check every compressed payload.
+function portableGzip(bytes, options) {
+  const packed = gzipSync(bytes, options);
+  packed[9] = 10;
+  if (!gunzipSync(packed).equals(bytes)) throw Error('Offline gzip round trip failed');
+  return packed;
+}
 
 const read = file => readFileSync(file, 'utf8').replaceAll('\r\n', '\n');
 
@@ -19,7 +28,7 @@ export function offlineHTML() {
   // Embed Stockfish 19 Lite Single JS + gzipped WASM (contains embedded NNUE weights) for zero-fetch file:// offline play
   const sfJs = read('vendor/stockfish/stockfish-19-lite-single.js');
   if (/<\/script/i.test(sfJs)) throw Error('Unsafe inline script in stockfish-19-lite-single.js');
-  const wasmGzB64 = gzipSync(readFileSync('vendor/stockfish/stockfish-19-lite-single.wasm'), { level: 9 }).toString('base64');
+  const wasmGzB64 = portableGzip(readFileSync('vendor/stockfish/stockfish-19-lite-single.wasm'), { level: 9 }).toString('base64');
   const embedScript = '<script>\nwindow.__CHESS_MASTER_EMBED__ = ' +
     JSON.stringify({ js: sfJs, wasmGzB64 }) + ';\n</script>';
 

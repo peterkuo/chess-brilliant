@@ -4,7 +4,7 @@ import { extname } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { preparePreview } from './prepare-preview.mjs';
 
-const ALLOWED_RE = /^(index\.html|offline\.html|versions\.js|history\/(?:index\.json|v\d{3,}\.html)|LICENSE|download\.js|style\.css|config\.js|engine\.js|ai-lite\.js|ai\.js|classics\.js|qr\.js|pvp\.js|app\.js|version\.js|locales\.js|site\.js|sitemap\.xml|sw\.js|manifest\.webmanifest|icons\/app-\d+\.png|vendor\/stockfish\/(?:stockfish-19-lite-single\.js|stockfish-19-lite-single\.wasm))$/;
+const ALLOWED_RE = /^(index\.html|offline\.html|versions\.js|history\/(?:index\.json|v\d{3,}\.html)|LICENSE|download\.js|style\.css|config\.js|engine\.js|brilliant\.js|ai-lite\.js|ai\.js|classics\.js|qr\.js|pvp\.js|app\.js|version\.js|locales\.js|site\.js|sitemap\.xml|sw\.js|manifest\.webmanifest|icons\/app-\d+\.png|vendor\/stockfish\/(?:stockfish-19-lite-single\.js|stockfish-19-lite-single\.wasm))$/;
 
 export function isAllowedPreviewFile(file) {
   return ALLOWED_RE.test(file);
