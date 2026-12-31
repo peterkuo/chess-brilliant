@@ -381,7 +381,8 @@ const messages = {
     "toastPlayerBrilliant": "!! Brilliant Move!",
     "toastSparringReady": "!! A Brilliant Move is available!",
     "toastSavedBrilliant": "Saved to My Brilliants!",
-    "reviewBrilliantItem": "!! #{ply} {move} (Save)"
+    "reviewBrilliantItem": "!! #{ply} {move} (Save)",
+    "feedback": "Report issue / suggestion / wish"
   },
   "zh-TW": {
     "name": "繁體中文",
@@ -763,7 +764,8 @@ const messages = {
     "toastPlayerBrilliant": "!! 精彩妙手！",
     "toastSparringReady": "!! 盤面出現妙手機會！",
     "toastSavedBrilliant": "已收藏至「我的妙手」！",
-    "reviewBrilliantItem": "!! 第 {ply} 步 {move}（收藏）"
+    "reviewBrilliantItem": "!! 第 {ply} 步 {move}（收藏）",
+    "feedback": "回報問題／建議／敲碗"
   },
   "zh-CN": {
     "name": "简体中文",
@@ -1145,7 +1147,8 @@ const messages = {
     "toastPlayerBrilliant": "!! 精彩妙手！",
     "toastSparringReady": "!! 盘面出现妙手机会！",
     "toastSavedBrilliant": "已收藏至“我的妙手”！",
-    "reviewBrilliantItem": "!! 第 {ply} 步 {move}（收藏）"
+    "reviewBrilliantItem": "!! 第 {ply} 步 {move}（收藏）",
+    "feedback": "反馈问题／建议／许愿"
   },
   "ja": {
     "name": "日本語",
@@ -1527,7 +1530,8 @@ const messages = {
     "toastPlayerBrilliant": "!! 素晴らしい妙手！",
     "toastSparringReady": "!! 妙手のチャンスがあります！",
     "toastSavedBrilliant": "マイ妙手に保存しました！",
-    "reviewBrilliantItem": "!! {ply}手目 {move}（保存）"
+    "reviewBrilliantItem": "!! {ply}手目 {move}（保存）",
+    "feedback": "不具合報告・ご提案・リクエスト"
   },
   "ko": {
     "name": "한국어",
@@ -1909,7 +1913,8 @@ const messages = {
     "toastPlayerBrilliant": "!! 환상적인 묘수!",
     "toastSparringReady": "!! 묘수 기회가 열렸습니다!",
     "toastSavedBrilliant": "내 묘수에 저장되었습니다!",
-    "reviewBrilliantItem": "!! {ply}수 {move} (저장)"
+    "reviewBrilliantItem": "!! {ply}수 {move} (저장)",
+    "feedback": "문제 신고 / 제안 / 새 앱 요청"
   },
   "es": {
     "name": "Español",
@@ -2291,7 +2296,8 @@ const messages = {
     "toastPlayerBrilliant": "!! Brilliant Move!",
     "toastSparringReady": "!! A Brilliant Move is available!",
     "toastSavedBrilliant": "Saved to My Brilliants!",
-    "reviewBrilliantItem": "!! #{ply} {move} (Save)"
+    "reviewBrilliantItem": "!! #{ply} {move} (Save)",
+    "feedback": "Reportar problema / sugerencia / idea"
   },
   "pt": {
     "name": "Português",
@@ -2673,7 +2679,8 @@ const messages = {
     "toastPlayerBrilliant": "!! Brilliant Move!",
     "toastSparringReady": "!! A Brilliant Move is available!",
     "toastSavedBrilliant": "Saved to My Brilliants!",
-    "reviewBrilliantItem": "!! #{ply} {move} (Save)"
+    "reviewBrilliantItem": "!! #{ply} {move} (Save)",
+    "feedback": "Relatar problema / sugestão / ideia"
   },
   "fr": {
     "name": "Français",
@@ -3055,7 +3062,8 @@ const messages = {
     "toastPlayerBrilliant": "!! Brilliant Move!",
     "toastSparringReady": "!! A Brilliant Move is available!",
     "toastSavedBrilliant": "Saved to My Brilliants!",
-    "reviewBrilliantItem": "!! #{ply} {move} (Save)"
+    "reviewBrilliantItem": "!! #{ply} {move} (Save)",
+    "feedback": "Signaler un bug / suggestion / idée"
   },
   "de": {
     "name": "Deutsch",
@@ -3437,7 +3445,8 @@ const messages = {
     "toastPlayerBrilliant": "!! Brilliant Move!",
     "toastSparringReady": "!! A Brilliant Move is available!",
     "toastSavedBrilliant": "Saved to My Brilliants!",
-    "reviewBrilliantItem": "!! #{ply} {move} (Save)"
+    "reviewBrilliantItem": "!! #{ply} {move} (Save)",
+    "feedback": "Problem melden / Vorschlag / Wunsch"
   },
   "it": {
     "name": "Italiano",
@@ -3819,7 +3828,8 @@ const messages = {
     "toastPlayerBrilliant": "!! Brilliant Move!",
     "toastSparringReady": "!! A Brilliant Move is available!",
     "toastSavedBrilliant": "Saved to My Brilliants!",
-    "reviewBrilliantItem": "!! #{ply} {move} (Save)"
+    "reviewBrilliantItem": "!! #{ply} {move} (Save)",
+    "feedback": "Segnala problema / suggerimento / idea"
   },
   "ru": {
     "name": "Русский",
@@ -4201,7 +4211,8 @@ const messages = {
     "toastPlayerBrilliant": "!! Brilliant Move!",
     "toastSparringReady": "!! A Brilliant Move is available!",
     "toastSavedBrilliant": "Saved to My Brilliants!",
-    "reviewBrilliantItem": "!! #{ply} {move} (Save)"
+    "reviewBrilliantItem": "!! #{ply} {move} (Save)",
+    "feedback": "Сообщить о проблеме / идея / пожелание"
   },
   "tr": {
     "name": "Türkçe",
@@ -4583,7 +4594,8 @@ const messages = {
     "toastPlayerBrilliant": "!! Brilliant Move!",
     "toastSparringReady": "!! A Brilliant Move is available!",
     "toastSavedBrilliant": "Saved to My Brilliants!",
-    "reviewBrilliantItem": "!! #{ply} {move} (Save)"
+    "reviewBrilliantItem": "!! #{ply} {move} (Save)",
+    "feedback": "Sorun bildir / öneri / yeni uygulama isteği"
   },
   "ar": {
     "name": "العربية",
@@ -4965,7 +4977,8 @@ const messages = {
     "toastPlayerBrilliant": "!! Brilliant Move!",
     "toastSparringReady": "!! A Brilliant Move is available!",
     "toastSavedBrilliant": "Saved to My Brilliants!",
-    "reviewBrilliantItem": "!! #{ply} {move} (Save)"
+    "reviewBrilliantItem": "!! #{ply} {move} (Save)",
+    "feedback": "الإبلاغ عن مشكلة / اقتراح / أمنية"
   },
   "hi": {
     "name": "हिन्दी",
@@ -5347,7 +5360,8 @@ const messages = {
     "toastPlayerBrilliant": "!! Brilliant Move!",
     "toastSparringReady": "!! A Brilliant Move is available!",
     "toastSavedBrilliant": "Saved to My Brilliants!",
-    "reviewBrilliantItem": "!! #{ply} {move} (Save)"
+    "reviewBrilliantItem": "!! #{ply} {move} (Save)",
+    "feedback": "समस्या रिपोर्ट / सुझाव / नए ऐप का अनुरोध"
   },
   "bn": {
     "name": "বাংলা",
@@ -5729,7 +5743,8 @@ const messages = {
     "toastPlayerBrilliant": "!! Brilliant Move!",
     "toastSparringReady": "!! A Brilliant Move is available!",
     "toastSavedBrilliant": "Saved to My Brilliants!",
-    "reviewBrilliantItem": "!! #{ply} {move} (Save)"
+    "reviewBrilliantItem": "!! #{ply} {move} (Save)",
+    "feedback": "সমস্যা জানান / পরামর্শ / নতুন অ্যাপের অনুরোধ"
   },
   "id": {
     "name": "Bahasa Indonesia",
@@ -6111,7 +6126,8 @@ const messages = {
     "toastPlayerBrilliant": "!! Brilliant Move!",
     "toastSparringReady": "!! A Brilliant Move is available!",
     "toastSavedBrilliant": "Saved to My Brilliants!",
-    "reviewBrilliantItem": "!! #{ply} {move} (Save)"
+    "reviewBrilliantItem": "!! #{ply} {move} (Save)",
+    "feedback": "Laporkan masalah / saran / ide aplikasi"
   },
   "vi": {
     "name": "Tiếng Việt",
@@ -6493,7 +6509,8 @@ const messages = {
     "toastPlayerBrilliant": "!! Brilliant Move!",
     "toastSparringReady": "!! A Brilliant Move is available!",
     "toastSavedBrilliant": "Saved to My Brilliants!",
-    "reviewBrilliantItem": "!! #{ply} {move} (Save)"
+    "reviewBrilliantItem": "!! #{ply} {move} (Save)",
+    "feedback": "Báo lỗi / góp ý / đề xuất ứng dụng"
   },
   "th": {
     "name": "ไทย",
@@ -6875,7 +6892,8 @@ const messages = {
     "toastPlayerBrilliant": "!! Brilliant Move!",
     "toastSparringReady": "!! A Brilliant Move is available!",
     "toastSavedBrilliant": "Saved to My Brilliants!",
-    "reviewBrilliantItem": "!! #{ply} {move} (Save)"
+    "reviewBrilliantItem": "!! #{ply} {move} (Save)",
+    "feedback": "แจ้งปัญหา / ข้อเสนอแนะ / ขอแอปใหม่"
   }
 };
 
